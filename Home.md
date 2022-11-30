@@ -1,0 +1,2 @@
+Welcome to the chainer_for_rebase wiki!
+`https://github.com/intel-innersource/frameworks.ai.pytorch.ipex-gpu/blob/mingxiao/model_convert/scripts/tools/model_convert/model_convert/api_supported_by_xpu.yaml`
